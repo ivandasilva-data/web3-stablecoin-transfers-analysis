@@ -29,14 +29,14 @@ On-chain analysis of **565.9M+ valid Ethereum transfers (77.8 GB)** across **USD
 | **USDT** | **358.28M** | $13.20T | $36,855 | **$588.88** | Everyday retail payments & global transfers |
 | **DAI** | 24.91M | $10.64T | **$427,302** | $1,424.33 | Decentralized DeFi vaults & arbitrage |
 
-![Total Transfer Volume by Stablecoin](images/01_total_volume_en.png)
+![Total Transfer Volume by Stablecoin](images/01_total_volume.png)
 
 ---
 
 ### 2. Capital Concentration: Whales vs. Retail
 Segmenting transfers via SQL window functions (`PARTITION BY token`) confirms a strong Pareto distribution: whales (`> $100K`) drive **98.14%** of DAI volume and **94.94%** of USDC, while **USDT** retains the largest mid-tier retail share (**12.27%** in `$1K–$100K` vs. `1.83%` in DAI).
 
-![Whale Volume Concentration](images/02_whale_concentration_en.png)
+![Whale Volume Concentration](images/02_whale_concentration.png)
 
 ---
 
@@ -55,6 +55,6 @@ Tracing top whale senders (`> $100K`) on **Etherscan** confirms that ecosystem l
 
 ### 4. Historical User Reach vs. Usage Intensity
 Using `APPROX_COUNT_DISTINCT` highlights a clear trade-off: **USDT** leads in mass adoption (**45.47M** unique wallets at **7.88 tx/wallet**), whereas **DAI** shows the highest recurrence (**10.13 tx/wallet** across **2.46M** wallets) due to automated smart contract activity.
-
+![Historical Unique Active Wallets](images/03_unique_wallets.png)
 ![Historical Unique Active Wallets](images/03_unique_wallets_en.png)
 
