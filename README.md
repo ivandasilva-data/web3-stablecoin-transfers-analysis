@@ -52,9 +52,9 @@ Tracing top whale senders (`> $100K`) on **Etherscan** confirms that ecosystem l
 | 5 | `0x55fe...44b8` | **Circle Treasury** (USDC Issuer) | 243,447 | **$1.10T** |
 
 ---
-
 ### 4. Historical User Reach vs. Usage Intensity
 Using `APPROX_COUNT_DISTINCT` highlights a clear trade-off: **USDT** leads in mass adoption (**45.47M** unique wallets at **7.88 tx/wallet**), whereas **DAI** shows the highest recurrence (**10.13 tx/wallet** across **2.46M** wallets) due to automated smart contract activity.
 ![Historical Unique Active Wallets](Images/03_unique_wallets.png)
-![Historical Unique Active Wallets](images/03_unique_wallets_en.png)
+
+
 
