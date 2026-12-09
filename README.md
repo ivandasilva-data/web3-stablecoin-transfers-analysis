@@ -37,7 +37,7 @@ On-chain analysis of **565.9M+ valid Ethereum transfers (77.8 GB)** across **USD
 ### 2. Transfer-Value Concentration: Large vs. Small Transfers
 Segmenting transfers via SQL window functions (`PARTITION BY token`) confirms a strong Pareto distribution: large transfers (`> $100K`) drive **98.14%** of DAI volume and **94.94%** of USDC, while **USDT** retains the largest mid-tier share (**12.27%** in `$1K–$100K` vs. `1.83%` in DAI).
 
-![Large-Transfer Volume Concentration](Images/02_whale_concentration.png)
+![Large-Transfer Volume Concentration](Images/02_large_transfer_concentration.png)
 
 ---
 
@@ -57,7 +57,7 @@ Tracing top sender addresses (`> $100K` transfer size) on **Etherscan** confirms
 ### 4. Historical Sender Reach vs. Usage Intensity
 Using `APPROX_COUNT_DISTINCT` on `from_address` (representing unique on-chain accounts/contracts rather than verified individuals) highlights a clear trade-off: **USDT** leads in sender address reach (**45.47M** unique sender addresses at **7.88 tx/address**), whereas **DAI** shows the highest recurrence (**10.13 tx/address** across **2.46M** addresses), indicating higher repeat activity per address.
 
-![Historical Unique Sender Addresses](Images/03_unique_wallets.png)
+![Historical Unique Sender Addresses](Images/03_unique_senders.png)
 
 ---
 
