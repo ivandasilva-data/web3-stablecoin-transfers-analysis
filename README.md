@@ -26,9 +26,9 @@ On-chain analysis of **565.9M+ valid Ethereum transfers (77.8 GB)** across **USD
 
 | Stablecoin | Valid Transfers | Estimated Volume (USD) | Mean Ticket | Median Ticket | Observed Transfer Profile |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **USDC** | 182.77M | **$20.43T** | $111,793 | **$822.53** | High-volume institutional & ecosystem transfers |
-| **USDT** | **358.28M** | $13.20T | $36,855 | **$588.73** | High-frequency small-value transfers |
-| **DAI** | 24.91M | $10.64T | **$427,302** | **$1,431.79** | High-value & large-ticket transfers |
+| **USDC** | 182.77M | **$20.43T** | $111,793 | **$827.37** | High-volume institutional & ecosystem transfers |
+| **USDT** | **358.28M** | $13.20T | $36,855 | **$588.14** | High-frequency small-value transfers |
+| **DAI** | 24.91M | $10.64T | **$427,302** | **$1,429.77** | High-value & large-ticket transfers |
 
 ![Total Transfer Volume by Stablecoin](Images/01_total_volume.png)
 
