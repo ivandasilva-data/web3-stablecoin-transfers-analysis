@@ -22,7 +22,7 @@ On-chain analysis of **565.9M+ valid Ethereum transfers (77.8 GB)** across **USD
 ## Key Findings
 
 ### 1. Volume & Typical Ticket by Stablecoin
-**USDC** drives the highest estimated transfer volume (**$20.43T**), **USDT** dominates high-frequency small-value transfers (**358.28M** transfers; **$588.73** median), and **DAI** exhibits the largest transfer sizes (**$427,302** average vs. **$1,431.79** median).
+**USDC** drives the highest estimated transfer volume (**$20.43T**), **USDT** dominates high-frequency small-value transfers (**358.28M** transfers; **$588.14** median), and **DAI** exhibits the largest transfer sizes (**$427,302** average vs. **$1,429.77** median).
 
 | Stablecoin | Valid Transfers | Estimated Volume (USD) | Mean Ticket | Median Ticket | Observed Transfer Profile |
 | :--- | :---: | :---: | :---: | :---: | :--- |
