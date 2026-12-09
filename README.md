@@ -37,14 +37,14 @@ On-chain analysis of **565.9M+ valid Ethereum transfers (77.8 GB)** across **USD
 ### 2. Transfer-Value Concentration: Large vs. Small Transfers
 Segmenting transfers via SQL window functions (`PARTITION BY token`) confirms a strong Pareto distribution: large transfers (`> $100K`) drive **98.14%** of DAI volume and **94.94%** of USDC, while **USDT** retains the largest mid-tier share (**12.27%** in `$1K–$100K` vs. `1.83%` in DAI).
 
-![Whale Volume Concentration](Images/02_whale_concentration.png)
+![Large-Transfer Volume Concentration](Images/02_whale_concentration.png)
 
 ---
 
-### 3. Top 5 Whale Sender Addresses (> $100K, 2017–2025)
+### 3. Top 5 Sender Addresses by Large-Transfer Volume (> $100K, 2017–2025)
 Tracing top sender addresses (`> $100K` transfer size) on **Etherscan** confirms that high-value volume is concentrated in smart contracts and exchange infrastructure. Primary token minting from the **Null Address** (`0x0000...0000`: **$2.60T** across **286,052** transfers) was separated from active senders:
 
-| Rank | Sender Address | Etherscan Label / Type | Whale Tx (`> $100K`) | Estimated Volume |
+| Rank | Sender Address | Etherscan Label / Type | Large Tx (> $100K) | Estimated Volume |
 | :---: | :--- | :--- | :---: | :---: |
 | 1 | `0x6074...04fa` | Unlabeled Smart Contract | 17,598 | **$1.65T** |
 | 2 | `0xbbbb...ffcb` | [**Morpho Blue**](https://etherscan.io/address/0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb) (DeFi Lending Protocol) | 202,066 | **$1.45T** |
@@ -57,7 +57,7 @@ Tracing top sender addresses (`> $100K` transfer size) on **Etherscan** confirms
 ### 4. Historical Sender Reach vs. Usage Intensity
 Using `APPROX_COUNT_DISTINCT` on `from_address` (representing unique on-chain accounts/contracts rather than verified individuals) highlights a clear trade-off: **USDT** leads in sender address reach (**45.47M** unique sender addresses at **7.88 tx/address**), whereas **DAI** shows the highest recurrence (**10.13 tx/address** across **2.46M** addresses), indicating higher repeat activity per address.
 
-![Historical Unique Active Wallets](Images/03_unique_wallets.png)
+![Historical Unique Sender Addresses](Images/03_unique_wallets.png)
 
 ---
 
