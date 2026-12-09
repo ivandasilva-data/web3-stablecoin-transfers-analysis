@@ -72,7 +72,7 @@ Using `APPROX_COUNT_DISTINCT` on `from_address` (representing unique on-chain ac
 ## How to Reproduce
 1. Clone this repository and install dependencies: `pip install -r requirements.txt`
 2. Download the Parquet partitions from the [BlockDB Hugging Face Dataset](https://huggingface.co/datasets/BlockDB/Stablecoin-Transfers-Ethereum-Cryptocurrency-Data) into a local `data/` directory.
-3. Update `DATA_PATH` in Cell 1 of `stablecoin_analysis.ipynb` if stored in a custom folder, then run all cells sequentially.
+3. Update `DATA_PATH` in the first code cell of `stablecoin_analysis.ipynb` if stored in a custom folder, then run all cells sequentially.
 
 
 
