@@ -1,6 +1,7 @@
 # Ethereum Stablecoin Transfer Activity & Capital Concentration (2017–2025)
 
-![Static Badge](https://img.shields.io/badge/Python-3.11-blue) ![Static Badge](https://img.shields.io/badge/SQL-DuckDB-yellow) ![Static Badge](https://img.shields.io/badge/Dataset-77.8_GB_Parquet-green) ![Static Badge](https://img.shields.io/badge/Network-Ethereum-purple)
+![Static Badge](https://img.shields.io/badge/Python-3.12-blue)
+ ![Static Badge](https://img.shields.io/badge/SQL-DuckDB-yellow) ![Static Badge](https://img.shields.io/badge/Dataset-77.8_GB_Parquet-green) ![Static Badge](https://img.shields.io/badge/Network-Ethereum-purple)
 
 ## Executive Summary
 On-chain analysis of **565.9M+ valid Ethereum transfers (77.8 GB)** across **USDT, USDC, and DAI (2017–2025)** to measure transfer activity, capital concentration, and sender address behavior:
