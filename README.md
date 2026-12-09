@@ -28,7 +28,7 @@ On-chain analysis of **565.9M+ valid Ethereum transfers (77.8 GB)** across **USD
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | **USDC** | 182.77M | **$20.43T** | $111,793 | **$822.53** | Regulated institutional & DeFi transfers |
 | **USDT** | **358.28M** | $13.20T | $36,855 | **$588.73** | High-frequency small-value & global transfers |
-| **DAI** | 24.91M | $10.64T | **$427,302** | **$1,431.79** | Decentralized DeFi vaults & arbitrage |
+| **DAI** | 24.91M | $10.64T | **$427,302** | **$1,431.79** | High-value DeFi & collateralized transfers |
 
 ![Total Transfer Volume by Stablecoin](Images/01_total_volume.png)
 
@@ -47,9 +47,9 @@ Tracing top sender addresses (`> $100K` transfer size) on **Etherscan** confirms
 | Rank | Sender Address | Etherscan Label / Type | Whale Tx (`> $100K`) | Estimated Volume |
 | :---: | :--- | :--- | :---: | :---: |
 | 1 | `0x6074...04fa` | Unlabeled Smart Contract | 17,598 | **$1.65T** |
-| 2 | `0xbbbb...ffcb` | [**Morpho Blue**](https://etherscan.io) (DeFi Lending Protocol) | 202,066 | **$1.45T** |
-| 3 | `0x28c6...1d60` | [**Binance 14**](https://etherscan.io) (CEX Hot Wallet) | 281,884 | **$1.21T** |
-| 4 | `0x55fe...44b8` | [**Circle Treasury**](https://etherscan.io) (USDC Issuer) | 243,447 | **$1.10T** |
+| 2 | `0xbbbb...ffcb` | [**Morpho Blue**](https://etherscan.io/address/0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb) (DeFi Lending Protocol) | 202,066 | **$1.45T** |
+| 3 | `0x28c6...1d60` | [**Binance 14**](https://etherscan.io/address/0x28c6c06298d514db089934071355e5743bf21d60) (CEX Hot Wallet) | 281,884 | **$1.21T** |
+| 4 | `0x55fe...44b8` | [**Circle Treasury**](https://etherscan.io/address/0x28c6c06298d514db089934071355e5743bf21d60) (USDC Issuer) | 243,447 | **$1.10T** |
 | 5 | `0x06cf...f5ef` | Unlabeled Smart Contract | 11,846 | **$1.02T** |
 
 ---
